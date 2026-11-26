@@ -1,43 +1,35 @@
-# Astro Starter Kit: Minimal
+# Portfolio (Astro)
 
-```sh
-npm create astro@latest -- --template minimal
+Mi primera web personal: una página de presentación con secciones de **sobre mí, experiencia, habilidades, proyectos y contacto**.
+
+> Mi portfolio actual es **[DavidOS](https://github.com/TurriAF/davidos)** → https://davidaguilar.netlify.app
+
+![Captura del portfolio](docs/captura.webp)
+
+## Tecnologías
+
+- **Astro** como generador de sitio estático.
+- **React** para los componentes interactivos (proyectos y animaciones al hacer scroll).
+- **Tailwind CSS** e iconos de Iconify y Lucide.
+- **TypeScript** para los datos (`src/data/portfolio.ts`).
+- Formulario de contacto con **Netlify Forms** y página de confirmación.
+
+## Cómo ejecutarlo
+
+Necesitas Node.js 22 o superior.
+
+```bash
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # genera dist/
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Estructura
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
 ```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+src/
+  components/   secciones de la página (Hero, SobreMi, Experiencia…)
+  data/         contenido en un único archivo (portfolio.ts)
+  layouts/      plantilla base
+  pages/        index y página de confirmación del formulario
+```
